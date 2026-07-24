@@ -1,0 +1,30 @@
+# Node
+node_modules/
+
+# Build
+dist/
+.next/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# AI/editor folders
+.agents/
+.claude/
+.windsurf/
+
+# Prisma
+prisma/dev.db
